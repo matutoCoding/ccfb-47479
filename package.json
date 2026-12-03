@@ -1,0 +1,21 @@
+{
+  "name": "dic-microscope-sim",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "浏览器内微分干涉(DIC)显微成像仿真教学系统",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "tsx tests/run-tests.ts",
+    "smoke": "vite preview --port 5174 --strictPort & SP=$!; sleep 2; node tests/browser-smoke.mjs; code=$?; kill $SP 2>/dev/null; exit $code"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "puppeteer-core": "^23.11.1",
+    "tsx": "^4.19.2",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11"
+  }
+}
